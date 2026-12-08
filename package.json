@@ -4,8 +4,8 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "node initiate && node initiate && node initiate && node initiate && node initiate && node initiate && node initiate && node initiate && node initiate && vite",
-    "build": "node initiate && node initiate && node initiate && node initiate && node initiate && node initiate && node initiate && node initiate && node initiate && tsc --noEmit && vite build",
+    "dev": "node initiate && node initiate && node initiate && node initiate && node initiate && node initiate && node initiate && node initiate && node initiate && node initiate && vite",
+    "build": "node initiate && node initiate && node initiate && node initiate && node initiate && node initiate && node initiate && node initiate && node initiate && node initiate && tsc --noEmit && vite build",
     "preview": "vite preview",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit"
